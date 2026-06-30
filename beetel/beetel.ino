@@ -22,7 +22,7 @@ std::vector<SongEntry> songCache;
 // ═══════════════════════════════════════════════════
 const char* WIFI_SSID     = "donut shop mini";
 const char* WIFI_PASS     = "hardpass";
-const char* API_BASE      = "http://192.168.1.35:8080";
+const char* API_BASE      = "http://192.168.1.110:63371";
 const char* API_KEY       = "test-api-key";
 
 const int NORMAL_VOLUME  = 100;
